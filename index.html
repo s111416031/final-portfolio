@@ -683,7 +683,7 @@
                 </article>
             </div>
 
-            <!-- 第五排：課餘影音紙片 -->
+<!-- 第五排：課餘影音紙片 -->
             <article id="interests" class="paper-sheet mb-5">
                 <div class="mag-head">
                     <h2>課餘生活與影音<span class="en">Interests</span></h2>
@@ -692,19 +692,112 @@
 
                 <ul class="nav nav-tabs mb-3" id="interestTab" role="tablist">
                     <li class="nav-item" role="presentation">
-                        <button class="nav-link active" id="drama-tab" data-bs-toggle="tab" data-bs-target="#drama-pane" type="button" role="tab">精選韓劇</button>
-                    </li>
-                    <li class="nav-item" role="presentation">
-                        <button class="nav-link" id="guitar-tab" data-bs-toggle="tab" data-bs-target="#guitar-pane" type="button" role="tab">吉他指彈</button>
+                        <button class="nav-link active" id="guitar-tab" data-bs-toggle="tab" data-bs-target="#guitar-pane" type="button" role="tab">吉他指彈</button>
                     </li>
                     <li class="nav-item" role="presentation">
                         <button class="nav-link" id="bands-tab" data-bs-toggle="tab" data-bs-target="#bands-pane" type="button" role="tab">樂團試聽</button>
                     </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="drama-tab" data-bs-toggle="tab" data-bs-target="#drama-pane" type="button" role="tab">精選韓劇</button>
+                    </li>
                 </ul>
 
                 <div class="tab-content" id="interestTabContent">
-                    <!-- 分頁 1：精選韓劇 -->
-                    <div class="tab-pane fade show active" id="drama-pane" role="tabpanel">
+                    <!-- 分頁 1：吉他指彈（預設顯示） -->
+                    <div class="tab-pane fade show active" id="guitar-pane" role="tabpanel">
+                        <p class="small mb-3" style="color: var(--muted);">近期比較沒時間錄自己的練習片段，先放上三位喜歡的指彈大師原曲演奏版本與練琴筆記：</p>
+                        <div class="row g-3">
+                            <div class="col-md-4">
+                                <div class="note-card p-2">
+                                    <div class="ratio ratio-16x9 mb-2">
+                                        <iframe src="https://www.youtube.com/embed/ukM_JPc1LNE" title="Like a star - Youngso Kim" allowfullscreen></iframe>
+                                    </div>
+                                    <div class="px-1">
+                                        <h6 class="fw-bold mb-0">《Like a star》</h6>
+                                        <div class="small mb-1" style="color: var(--muted);">金英素 (Youngso Kim)</div>
+                                        <p class="small mb-0">溫柔抒情的指彈曲目，主要練習主歌與副歌的流暢銜接。</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="note-card p-2">
+                                    <div class="ratio ratio-16x9 mb-2">
+                                        <iframe src="https://www.youtube.com/embed/dPs-q9kGe-g" title="Fight - Kotaro Oshio" allowfullscreen></iframe>
+                                    </div>
+                                    <div class="px-1">
+                                        <h6 class="fw-bold mb-0">《Fight》</h6>
+                                        <div class="small mb-1" style="color: var(--muted);">押尾コータロー (Kotaro Oshio)</div>
+                                        <p class="small mb-0">節奏感強烈的經典指彈曲，運用敲板與打弦技巧，考驗右手穩定度。</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="note-card p-2">
+                                    <div class="ratio ratio-16x9 mb-2">
+                                        <iframe src="https://www.youtube.com/embed/i459z2NAAXc" title="Flaming - Sungha Jung" allowfullscreen></iframe>
+                                    </div>
+                                    <div class="px-1">
+                                        <h6 class="fw-bold mb-0">《Flaming》</h6>
+                                        <div class="small mb-1" style="color: var(--muted);">鄭成河 (Sungha Jung)</div>
+                                        <p class="small mb-0">充滿速度感與爆發力，高速換把位對左手小指很有挑戰性。</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 分頁 2：樂團播放器 -->
+                    <div class="tab-pane fade" id="bands-pane" role="tabpanel">
+                        <p class="small mb-3" style="color: var(--muted);">點播放即可直接試聽片段（想換副歌秒數，修改網址裡的 <code>start</code> 與 <code>end</code> 數字即可）。</p>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <div class="player-card">
+                                    <h3>NOW PLAYING &middot; DAY6</h3>
+                                    <p class="small mb-2" style="color: #aebbc9;">每一首都像在幫情緒說話的韓國樂團，打氣或放空都很適合聽。</p>
+
+                                    <div class="track-title"><span>01. Welcome to the Show</span><span>1:00–1:35</span></div>
+                                    <div class="ratio ratio-16x9" style="max-height: 140px;">
+                                        <iframe src="https://www.youtube.com/embed/RowlrvmyFEk?start=60&end=95" title="DAY6 - Welcome to the Show" allowfullscreen></iframe>
+                                    </div>
+
+                                    <div class="track-title"><span>02. Zombie</span><span>1:00–1:35</span></div>
+                                    <div class="ratio ratio-16x9" style="max-height: 140px;">
+                                        <iframe src="https://www.youtube.com/embed/k8gx-C7GCGU?start=60&end=95" title="DAY6 - Zombie" allowfullscreen></iframe>
+                                    </div>
+
+                                    <div class="track-title"><span>03. Somehow</span><span>0:55–1:30</span></div>
+                                    <div class="ratio ratio-16x9" style="max-height: 140px;">
+                                        <iframe src="https://www.youtube.com/embed/S8bQtknSNW0?start=55&end=90" title="DAY6 - Somehow" allowfullscreen></iframe>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-md-6">
+                                <div class="player-card">
+                                    <h3>NOW PLAYING &middot; CNBLUE</h3>
+                                    <p class="small mb-2" style="color: #aebbc9;">從經典搖滾到抒情慢歌都超耐聽，現場 Live 氣氛非常有感染力。</p>
+
+                                    <div class="track-title"><span>01. 99%</span><span>0:50–1:25</span></div>
+                                    <div class="ratio ratio-16x9" style="max-height: 140px;">
+                                        <iframe src="https://www.youtube.com/embed/VtXAMMnk-40?start=50&end=85" title="CNBLUE - 99%" allowfullscreen></iframe>
+                                    </div>
+
+                                    <div class="track-title"><span>02. Anthem of Life</span><span>1:00–1:35</span></div>
+                                    <div class="ratio ratio-16x9" style="max-height: 140px;">
+                                        <iframe src="https://www.youtube.com/embed/zjG2-lnKrhY?start=60&end=95" title="CNBLUE - Anthem of Life" allowfullscreen></iframe>
+                                    </div>
+
+                                    <div class="track-title"><span>03. Y, Why…</span><span>1:00–1:35</span></div>
+                                    <div class="ratio ratio-16x9" style="max-height: 140px;">
+                                        <iframe src="https://www.youtube.com/embed/Z_dK9oP8UTc?start=60&end=95" title="CNBLUE - Y, Why…" allowfullscreen></iframe>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 分頁 3：精選韓劇 -->
+                    <div class="tab-pane fade" id="drama-pane" role="tabpanel">
                         <p class="small mb-2" style="color: var(--muted);">評分說明：<strong>🎉/10</strong> 為殿堂級最愛，<strong>10/10</strong> 為私心滿分片單。</p>
 
                         <h3 class="h6 fw-bold mb-2">殿堂級最愛（🎉/10）</h3>
@@ -771,99 +864,6 @@
                                     <li class="py-1 border-bottom"><strong>百日謊言</strong>（金裕貞 朴珍榮 金賢珠 等）</li>
                                     <li class="py-1 border-bottom"><strong>屍速列車</strong>（孔劉 鄭裕美 馬東石 崔宇植）</li>
                                 </ul>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- 分頁 2：吉他指彈 -->
-                    <div class="tab-pane fade" id="guitar-pane" role="tabpanel">
-                        <p class="small mb-3" style="color: var(--muted);">近期比較沒時間錄自己的練習片段，先放上三位喜歡的指彈大師原曲演奏版本與練琴筆記：</p>
-                        <div class="row g-3">
-                            <div class="col-md-4">
-                                <div class="note-card p-2">
-                                    <div class="ratio ratio-16x9 mb-2">
-                                        <iframe src="https://www.youtube.com/embed/ukM_JPc1LNE" title="Like a star - Youngso Kim" allowfullscreen></iframe>
-                                    </div>
-                                    <div class="px-1">
-                                        <h6 class="fw-bold mb-0">《Like a star》</h6>
-                                        <div class="small mb-1" style="color: var(--muted);">金英素 (Youngso Kim)</div>
-                                        <p class="small mb-0">溫柔抒情的指彈曲目，主要練習主歌與副歌的流暢銜接。</p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-md-4">
-                                <div class="note-card p-2">
-                                    <div class="ratio ratio-16x9 mb-2">
-                                        <iframe src="https://www.youtube.com/embed/dPs-q9kGe-g" title="Fight - Kotaro Oshio" allowfullscreen></iframe>
-                                    </div>
-                                    <div class="px-1">
-                                        <h6 class="fw-bold mb-0">《Fight》</h6>
-                                        <div class="small mb-1" style="color: var(--muted);">押尾コータロー (Kotaro Oshio)</div>
-                                        <p class="small mb-0">節奏感強烈的經典指彈曲，運用敲板與打弦技巧，考驗右手穩定度。</p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-md-4">
-                                <div class="note-card p-2">
-                                    <div class="ratio ratio-16x9 mb-2">
-                                        <iframe src="https://www.youtube.com/embed/i459z2NAAXc" title="Flaming - Sungha Jung" allowfullscreen></iframe>
-                                    </div>
-                                    <div class="px-1">
-                                        <h6 class="fw-bold mb-0">《Flaming》</h6>
-                                        <div class="small mb-1" style="color: var(--muted);">鄭成河 (Sungha Jung)</div>
-                                        <p class="small mb-0">充滿速度感與爆發力，高速換把位對左手小指很有挑戰性。</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- 分頁 3：樂團播放器 -->
-                    <div class="tab-pane fade" id="bands-pane" role="tabpanel">
-                        <p class="small mb-3" style="color: var(--muted);">點播放即可直接試聽片段（想換副歌秒數，修改網址裡的 <code>start</code> 與 <code>end</code> 數字即可）。</p>
-                        <div class="row g-3">
-                            <div class="col-md-6">
-                                <div class="player-card">
-                                    <h3>NOW PLAYING &middot; DAY6</h3>
-                                    <p class="small mb-2" style="color: #aebbc9;">每一首都像在幫情緒說話的韓國樂團，打氣或放空都很適合聽。</p>
-
-                                    <div class="track-title"><span>01. Welcome to the Show</span><span>1:00–1:35</span></div>
-                                    <div class="ratio ratio-16x9" style="max-height: 140px;">
-                                        <iframe src="https://www.youtube.com/embed/RowlrvmyFEk?start=60&end=95" title="DAY6 - Welcome to the Show" allowfullscreen></iframe>
-                                    </div>
-
-                                    <div class="track-title"><span>02. Zombie</span><span>1:00–1:35</span></div>
-                                    <div class="ratio ratio-16x9" style="max-height: 140px;">
-                                        <iframe src="https://www.youtube.com/embed/k8gx-C7GCGU?start=60&end=95" title="DAY6 - Zombie" allowfullscreen></iframe>
-                                    </div>
-
-                                    <div class="track-title"><span>03. Somehow</span><span>0:55–1:30</span></div>
-                                    <div class="ratio ratio-16x9" style="max-height: 140px;">
-                                        <iframe src="https://www.youtube.com/embed/S8bQtknSNW0?start=55&end=90" title="DAY6 - Somehow" allowfullscreen></iframe>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="col-md-6">
-                                <div class="player-card">
-                                    <h3>NOW PLAYING &middot; CNBLUE</h3>
-                                    <p class="small mb-2" style="color: #aebbc9;">從經典搖滾到抒情慢歌都超耐聽，現場 Live 氣氛非常有感染力。</p>
-
-                                    <div class="track-title"><span>01. 99%</span><span>0:50–1:25</span></div>
-                                    <div class="ratio ratio-16x9" style="max-height: 140px;">
-                                        <iframe src="https://www.youtube.com/embed/VtXAMMnk-40?start=50&end=85" title="CNBLUE - 99%" allowfullscreen></iframe>
-                                    </div>
-
-                                    <div class="track-title"><span>02. Anthem of Life</span><span>1:00–1:35</span></div>
-                                    <div class="ratio ratio-16x9" style="max-height: 140px;">
-                                        <iframe src="https://www.youtube.com/embed/zjG2-lnKrhY?start=60&end=95" title="CNBLUE - Anthem of Life" allowfullscreen></iframe>
-                                    </div>
-
-                                    <div class="track-title"><span>03. Y, Why…</span><span>1:00–1:35</span></div>
-                                    <div class="ratio ratio-16x9" style="max-height: 140px;">
-                                        <iframe src="https://www.youtube.com/embed/Z_dK9oP8UTc?start=60&end=95" title="CNBLUE - Y, Why…" allowfullscreen></iframe>
-                                    </div>
-                                </div>
                             </div>
                         </div>
                     </div>
