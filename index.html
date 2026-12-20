@@ -363,8 +363,9 @@
         }
         .film-frame:hover { transform: scale(1.02); }
         .film-img-wrap {
+            position: relative;
             width: 100%;
-            height: 215px;
+            height: 230px;
             overflow: hidden;
             background: #0d0f12;
         }
@@ -373,12 +374,24 @@
             height: 100%;
             object-fit: cover;
             display: block;
-            /* 輕微統一三張照片的色調，更有底片感 */
             filter: contrast(0.96) saturate(0.92);
         }
-        /* 把前兩張自帶的白邊稍微放大裁掉 */
+        /* 把前兩張自帶的白邊裁乾淨 */
         .film-crop-white {
-            transform: scale(1.14);
+            transform: scale(1.24);
+        }
+        /* 第三張：模糊背景延伸 + 完整顯示原圖 */
+        .film-blur-bg {
+            position: absolute;
+            inset: 0;
+            transform: scale(1.3);
+            filter: blur(14px) brightness(0.55) saturate(0.85) !important;
+            z-index: 1;
+        }
+        .film-img-contain {
+            position: relative;
+            z-index: 2;
+            object-fit: contain !important;
         }
         .film-frame figcaption {
             text-align: center;
@@ -749,7 +762,8 @@
                             <div class="col-md-4">
                                 <figure class="film-frame">
                                     <div class="film-img-wrap">
-                                        <img src="images/IMG_8879.PNG" alt="生活紀錄 03" style="object-position: center 45%;">
+                                        <img src="images/IMG_8879.PNG" alt="" class="film-blur-bg" aria-hidden="true">
+                                        <img src="images/IMG_8879.PNG" alt="生活紀錄 03" class="film-img-contain">
                                     </div>
                                     <figcaption>FILM 03 &middot; DAILY</figcaption>
                                 </figure>
