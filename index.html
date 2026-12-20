@@ -703,49 +703,120 @@
                 </ul>
 
                 <div class="tab-content" id="interestTabContent">
-                    <!-- 分頁 1：吉他指彈（預設顯示） -->
-                    <div class="tab-pane fade show active" id="guitar-pane" role="tabpanel">
-                        <p class="small mb-3" style="color: var(--muted);">近期比較沒時間錄自己的練習片段，先放上三位喜歡的指彈大師原曲演奏版本與練琴筆記：</p>
-                        <div class="row g-3">
-                            <div class="col-md-4">
-                                <div class="note-card p-2">
-                                    <div class="ratio ratio-16x9 mb-2">
-                                        <iframe src="https://www.youtube.com/embed/ukM_JPc1LNE" title="Like a star - Youngso Kim" allowfullscreen></iframe>
-                                    </div>
-                                    <div class="px-1">
-                                        <h6 class="fw-bold mb-0">《Like a star》</h6>
-                                        <div class="small mb-1" style="color: var(--muted);">金英素 (Youngso Kim)</div>
-                                        <p class="small mb-0">溫柔抒情的指彈曲目，主要練習主歌與副歌的流暢銜接。</p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-md-4">
-                                <div class="note-card p-2">
-                                    <div class="ratio ratio-16x9 mb-2">
-                                        <iframe src="https://www.youtube.com/embed/dPs-q9kGe-g" title="Fight - Kotaro Oshio" allowfullscreen></iframe>
-                                    </div>
-                                    <div class="px-1">
-                                        <h6 class="fw-bold mb-0">《Fight》</h6>
-                                        <div class="small mb-1" style="color: var(--muted);">押尾コータロー (Kotaro Oshio)</div>
-                                        <p class="small mb-0">節奏感強烈的經典指彈曲，運用敲板與打弦技巧，考驗右手穩定度。</p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-md-4">
-                                <div class="note-card p-2">
-                                    <div class="ratio ratio-16x9 mb-2">
-                                        <iframe src="https://www.youtube.com/embed/i459z2NAAXc" title="Flaming - Sungha Jung" allowfullscreen></iframe>
-                                    </div>
-                                    <div class="px-1">
-                                        <h6 class="fw-bold mb-0">《Flaming》</h6>
-                                        <div class="small mb-1" style="color: var(--muted);">鄭成河 (Sungha Jung)</div>
-                                        <p class="small mb-0">充滿速度感與爆發力，高速換把位對左手小指很有挑戰性。</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+                    <!-- 分頁 1：吉他指彈（真實練習筆記與心得） -->
+<div class="tab-pane fade show active" id="guitar-pane" role="tabpanel">
+    
+    <!-- 練琴背景故事卡片 -->
+    <div class="note-card p-4 mb-4" style="background: rgba(255, 255, 255, 0.95); border-left: 3px solid var(--accent);">
+        <div class="d-flex flex-wrap align-items-center justify-content-between mb-2">
+            <h5 class="fw-bold mb-0" style="color: var(--morandi-deep);">
+                🎸 練琴筆記：從高中社團到指彈練習
+            </h5>
+            <span class="badge" style="background-color: var(--morandi-blue); color: #fff; font-size: 0.75rem;">
+                Guitar Journey &middot; Since High School
+            </span>
+        </div>
+        
+        <p class="mb-3 small">
+            高中加入吉他社開始接觸吉他，當時最迷戀的就是指彈（Fingerstyle）細膩的旋律線。那時曾練過一段《Like a star》並留下了當時的社團練習錄音。
+            現在三首曲目主要都是跟著 YouTube 頻道 <a href="https://youtu.be/-VMYHMHYFpw" target="_blank" rel="noopener" style="color: var(--morandi-deep); text-decoration: underline;"><strong>「元子彈吉他」</strong></a> 的詳細教學與同步譜例練習，反覆慢速對譜、拆解左右手手法。
+        </p>
 
+        <!-- 練習狀態與錄音檔 -->
+        <div class="row g-3">
+            <div class="col-md-7">
+                <div class="p-3" style="background: #f1f5f9; border: 1px dashed var(--line); font-size: 0.85rem;">
+                    <div class="fw-bold mb-2 text-secondary">⏳ 目前練習進度：</div>
+                    <div class="mb-2">
+                        <span>《Like a star》</span>
+                        <div class="progress mt-1" style="height: 6px;">
+                            <div class="progress-bar" role="progressbar" style="width: 75%; background-color: var(--morandi-blue);" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                        <small class="text-muted">主歌與副歌銜接（目標：流暢度與換把位無痕）</small>
+                    </div>
+                    <div class="mb-2">
+                        <span>《Fight》</span>
+                        <div class="progress mt-1" style="height: 6px;">
+                            <div class="progress-bar" role="progressbar" style="width: 45%; background-color: var(--morandi-blue);" aria-valuenow="45" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                        <small class="text-muted">右手 Slap 敲板與打弦顆粒感（右手穩定度磨練中）</small>
+                    </div>
+                    <div>
+                        <span>《Flaming》</span>
+                        <div class="progress mt-1" style="height: 6px;">
+                            <div class="progress-bar" role="progressbar" style="width: 30%; background-color: var(--morandi-blue);" aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                        <small class="text-muted">高速換把位與小指靈活度（麒麟臂養成中）</small>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-5">
+                <div class="p-3 h-100 d-flex flex-column justify-content-between" style="background: #f8fafc; border: 1px solid var(--line);">
+                    <div>
+                        <div class="fw-bold mb-1" style="font-size: 0.85rem; color: var(--morandi-deep);">
+                            🎧 高中社團練習錄音《Like a star》片段：
+                        </div>
+                        <small class="text-muted d-block mb-2">保留當時高中社團第一次練指彈的粗糙音軌：</small>
+                    </div>
+                    <audio controls class="w-100 mb-2" style="height: 36px;">
+                        <source src="images/like-a-star.mp3" type="audio/mpeg">
+                        你的瀏覽器不支援音訊播放。
+                    </audio>
+                    <small class="text-muted" style="font-size: 0.72rem;">
+                        ※ 錄音檔請上傳至 <code>images/like-a-star.mp3</code>
+                    </small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 三位大師原曲卡片 -->
+    <div class="row g-3">
+        <div class="col-md-4">
+            <div class="note-card p-2">
+                <div class="ratio ratio-16x9 mb-2">
+                    <iframe src="https://www.youtube.com/embed/ukM_JPc1LNE" title="Like a star - Youngso Kim" allowfullscreen></iframe>
+                </div>
+                <div class="px-1">
+                    <h6 class="fw-bold mb-0">《Like a star》</h6>
+                    <div class="small mb-1" style="color: var(--muted);">金英素 (Youngso Kim) 版本</div>
+                    <p class="small mb-0 text-muted">
+                        特殊調弦 / 抒情流暢。旋律細膩柔和，對泛音與滑音的控制要求極高。
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="note-card p-2">
+                <div class="ratio ratio-16x9 mb-2">
+                    <iframe src="https://www.youtube.com/embed/dPs-q9kGe-g" title="Fight - Kotaro Oshio" allowfullscreen></iframe>
+                </div>
+                <div class="px-1">
+                    <h6 class="fw-bold mb-0">《Fight》</h6>
+                    <div class="small mb-1" style="color: var(--muted);">押尾コータロー (Kotaro Oshio) 版本</div>
+                    <p class="small mb-0 text-muted">
+                        經典押尾敲擊技巧。重音敲板、打弦與點弦手法並用，節奏感與張力十足。
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="note-card p-2">
+                <div class="ratio ratio-16x9 mb-2">
+                    <iframe src="https://www.youtube.com/embed/i459z2NAAXc" title="Flaming - Sungha Jung" allowfullscreen></iframe>
+                </div>
+                <div class="px-1">
+                    <h6 class="fw-bold mb-0">《Flaming》</h6>
+                    <div class="small mb-1" style="color: var(--muted);">鄭成河 (Sungha Jung) 版本</div>
+                    <p class="small mb-0 text-muted">
+                        速度與爆發力兼具。大量高速和弦變換與打弦切音，對指力與耐力是一大考驗。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
                     <!-- 分頁 2：樂團播放器 -->
                     <div class="tab-pane fade" id="bands-pane" role="tabpanel">
                         <p class="small mb-3" style="color: var(--muted);">點播放即可直接試聽片段（想換副歌秒數，修改網址裡的 <code>start</code> 與 <code>end</code> 數字即可）。</p>
