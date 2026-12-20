@@ -376,10 +376,19 @@
             display: block;
             filter: contrast(0.96) saturate(0.92);
         }
-        /* 把前兩張自帶的白邊裁乾淨 */
+        /* 把前兩張自帶的白邊裁乾淨（不繼續放大免得切到頭頂） */
         .film-crop-white {
             transform: scale(1.24);
         }
+        /* 用同色內框遮掉左右剩餘的細白邊 */
+        .film-img-wrap:has(.film-crop-white)::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        box-shadow: inset 14px 0 0 #0d0f12, inset -14px 0 0 #0d0f12;
+        pointer-events: none;
+        z-index: 3;
+    }
         /* 第三張：模糊背景延伸 + 完整顯示原圖 */
         .film-blur-bg {
             position: absolute;
