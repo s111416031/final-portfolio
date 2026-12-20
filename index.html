@@ -191,15 +191,15 @@
             color: var(--accent);
         }
 
-        /* 錯位留白（電腦版才拉出不規則高低差） */
-        @media (min-width: 768px) {
-            .offset-down-sm { margin-top: 32px; }
-            .offset-down-md { margin-top: 48px; }
-            .offset-up-sm { margin-top: -18px; }
-            .tilt-left { transform: rotate(-1.2deg); }
-            .tilt-right { transform: rotate(1.1deg); }
-            .tilt-film { transform: rotate(-0.8deg); }
-        }
+        /* 1. 把負邊距改成正的，不要往上蓋到拍立得 */
+    @media (min-width: 768px) {
+    .offset-down-sm { margin-top: 32px; }
+    .offset-down-md { margin-top: 48px; }
+    .offset-up-sm { margin-top: 12px; } /* 原本是 -18px */
+    .tilt-left { transform: rotate(-1.2deg); }
+    .tilt-right { transform: rotate(1.1deg); }
+    .tilt-film { transform: rotate(-0.8deg); }
+}
 
         /* 拍立得與便利貼（修好不擋字） */
         .polaroid-stage {
@@ -252,22 +252,24 @@
             letter-spacing: 0.08em;
             margin-top: 8px;
         }
-        .sticky-note {
-            position: absolute;
-            bottom: -18px;
-            left: -34px;
-            background: #eef3f9;
-            border: 1px solid #c3d0de;
-            box-shadow: 3px 6px 14px rgba(60, 76, 94, 0.12);
-            padding: 7px 12px;
-            font-size: 0.7rem;
-            line-height: 1.5;
-            color: #4f6278;
-            font-weight: 600;
-            letter-spacing: 0.05em;
-            transform: rotate(-7deg);
-            transition: transform 0.25s ease;
-        }
+        /* 2. 調整便利貼位置並拉高層級，不擋到 Dorothy 字樣 */
+    .sticky-note {
+        position: absolute;
+        bottom: 48px;      /* 往上移到白框左側，避開 Dorothy 文字 */
+        left: -34px;
+        z-index: 6;        /* 確保不被其他卡片遮住 */
+        background: #eef3f9;
+        border: 1px solid #c3d0de;
+        box-shadow: 3px 6px 14px rgba(60, 76, 94, 0.12);
+        padding: 6px 12px;
+        font-size: 0.75rem;
+        line-height: 1.4;
+        color: #4f6278;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        transform: rotate(-7deg);
+        transition: transform 0.25s ease;
+    }
         .polaroid-stage:hover .sticky-note {
             transform: rotate(-3deg) translateY(-3px);
         }
@@ -540,7 +542,7 @@
                             <figcaption class="polaroid-caption">Dorothy &middot; NTUE CS</figcaption>
                         </figure>
                         <div class="sticky-note">
-                            NTUE CS<br>DAY6<br>Guitar ☆
+                            NTUE CS ☆
                         </div>
                     </div>
                 </div>
@@ -671,7 +673,7 @@
                             </div>
                             <div class="col-md-4">
                                 <figure class="film-frame">
-                                    <img src="images/IMG_8879.PNG" alt="生活紀錄 03" style="object-position: 50% 28%;">
+                                    <img src="images/IMG_8879.PNG" alt="生活紀錄 03" style="object-fit: contain; background-color: #0d0f12;">
                                     <figcaption>FILM 03 &middot; DAILY</figcaption>
                                 </figure>
                             </div>
