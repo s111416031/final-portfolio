@@ -29,11 +29,14 @@
             min-height: 100vh;
             background-color: var(--bg-mist);
             background-image:
-                radial-gradient(ellipse at 12% 16%, rgba(132, 155, 181, 0.42) 0%, transparent 50%),
-                radial-gradient(ellipse at 86% 12%, rgba(255, 255, 255, 0.65) 0%, transparent 45%),
-                radial-gradient(ellipse at 74% 62%, rgba(111, 134, 160, 0.28) 0%, transparent 52%),
-                radial-gradient(ellipse at 18% 82%, rgba(255, 255, 255, 0.72) 0%, transparent 48%),
-                linear-gradient(125deg, #d5dfea 0%, #c6d5e4 40%, #e6edf4 72%, #c2d1e1 100%);
+                /* 細緻大理石紋路（SVG 噪點與柔和脈絡） */
+                url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600'%3E%3Cfilter id='marble'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.012 0.025' numOctaves='5' seed='7' result='noise'/%3E%3CfeDisplacementMap in='SourceGraphic' in2='noise' scale='38'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.42  0 0 0 0 0.50  0 0 0 0 0.60  0 0 0 0.14 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23marble)'/%3E%3C/svg%3E"),
+                /* 原本的莫蘭迪霧藍水彩漸層 */
+                radial-gradient(ellipse at 12% 16%, rgba(132, 155, 181, 0.36) 0%, transparent 52%),
+                radial-gradient(ellipse at 86% 12%, rgba(255, 255, 255, 0.72) 0%, transparent 45%),
+                radial-gradient(ellipse at 74% 62%, rgba(111, 134, 160, 0.24) 0%, transparent 52%),
+                radial-gradient(ellipse at 18% 82%, rgba(255, 255, 255, 0.78) 0%, transparent 48%),
+                linear-gradient(125deg, #dce5ef 0%, #cfdbe8 42%, #eef2f7 74%, #cbd8e6 100%);
             background-attachment: fixed;
             padding: 0 14px 64px 14px;
             overflow-x: hidden;
@@ -688,7 +691,7 @@
                                     <h3 class="h6 fw-bold mb-1">個人學術與興趣網站（本網站）</h3>
                                     <p class="small mb-2" style="color: var(--muted);">HTML5 &middot; CSS3 &middot; Bootstrap 5 RWD &middot; GitHub Pages</p>
                                     <p class="small mb-0">
-                                        多媒體課程實作網站。結合不規則雜誌拼貼、莫蘭迪霧藍水彩背景、拍立得與底片元素，並嵌入 YouTube 影片、樂團試聽與交流表單。
+                                        多媒體課程實作網站。結合不規則雜誌拼貼、莫蘭迪霧藍大理石紋背景、拍立得與底片元素，並嵌入 YouTube 影片、樂團試聽與交流表單。
                                     </p>
                                 </div>
                             </div>
@@ -1071,7 +1074,6 @@
                                     <li class="py-1 border-bottom"><strong>請回答1988</strong>（李惠利 朴寶劍 柳俊烈 等）</li>
                                     <li class="py-1 border-bottom"><strong>請回答1997</strong>（鄭恩地 徐仁國）</li>
                                     <li class="py-1 border-bottom"><strong>苦盡柑來遇見你</strong>（李知恩 朴寶劍）</li>
-                
                                 </ul>
                             </div>
                             <div class="col-md-6">
@@ -1084,7 +1086,6 @@
                                     <li class="py-1 border-bottom"><strong>Signal 信號</strong>（李帝勳 趙震雄 金憓秀）</li>
                                     <li class="py-1 border-bottom"><strong>D.P：逃兵追緝令</strong>（丁海寅 具教煥）</li>
                                     <li class="py-1 border-bottom"><strong>百日謊言</strong>（金裕貞 朴珍榮 金賢珠 等）</li>
-            
                                 </ul>
                             </div>
                         </div>
