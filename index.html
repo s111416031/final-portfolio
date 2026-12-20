@@ -362,11 +362,23 @@
             transition: transform 0.25s;
         }
         .film-frame:hover { transform: scale(1.02); }
-        .film-frame img {
+        .film-img-wrap {
             width: 100%;
             height: 215px;
+            overflow: hidden;
+            background: #0d0f12;
+        }
+        .film-frame img {
+            width: 100%;
+            height: 100%;
             object-fit: cover;
             display: block;
+            /* 輕微統一三張照片的色調，更有底片感 */
+            filter: contrast(0.96) saturate(0.92);
+        }
+        /* 把前兩張自帶的白邊稍微放大裁掉 */
+        .film-crop-white {
+            transform: scale(1.14);
         }
         .film-frame figcaption {
             text-align: center;
@@ -720,19 +732,25 @@
                         <div class="row g-2">
                             <div class="col-md-4">
                                 <figure class="film-frame">
-                                    <img src="images/IMG_1484.JPG" alt="生活紀錄 01">
+                                    <div class="film-img-wrap">
+                                        <img src="images/IMG_1484.JPG" alt="生活紀錄 01" class="film-crop-white">
+                                    </div>
                                     <figcaption>FILM 01 &middot; MOMENT</figcaption>
                                 </figure>
                             </div>
                             <div class="col-md-4">
                                 <figure class="film-frame">
-                                    <img src="images/IMG_1486.JPG" alt="生活紀錄 02">
+                                    <div class="film-img-wrap">
+                                        <img src="images/IMG_1486.JPG" alt="生活紀錄 02" class="film-crop-white">
+                                    </div>
                                     <figcaption>FILM 02 &middot; MEMORY</figcaption>
                                 </figure>
                             </div>
                             <div class="col-md-4">
                                 <figure class="film-frame">
-                                    <img src="images/IMG_8879.PNG" alt="生活紀錄 03" style="object-fit: contain; background-color: #0d0f12;">
+                                    <div class="film-img-wrap">
+                                        <img src="images/IMG_8879.PNG" alt="生活紀錄 03" style="object-position: center 45%;">
+                                    </div>
                                     <figcaption>FILM 03 &middot; DAILY</figcaption>
                                 </figure>
                             </div>
