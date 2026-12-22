@@ -107,7 +107,7 @@
             font-size: 0.86rem;
             font-weight: 600;
             letter-spacing: 0.06em;
-            margin-left: 20px;
+            margin-left: 18px;
             padding-bottom: 3px;
             border-bottom: 1px solid transparent;
             transition: color 0.2s, border-color 0.2s;
@@ -595,14 +595,12 @@
                 <div class="masthead-sub">Dorothy Hsu &middot; Vol. 02 &middot; NTUE CS</div>
             </div>
             <nav>
-                <a href="#about">關於</a>
-                <a href="#coursework">修課</a>
-                <a href="#projects">專案</a>
-                <a href="#portfolio">作品集</a>
-                <a href="#film">底片</a>
-                <a href="#interests">影音</a>
-                <a href="#contact">留言</a>
-            </nav>
+    <a href="#about">關於我</a>
+    <a href="#portfolio">作品集</a>
+    <a href="#film">興趣生活</a>
+    <a href="#reflection">學習心得</a>
+    <a href="#contact">聯絡我</a>
+</nav>
         </header>
 
         <main>
@@ -702,6 +700,12 @@
                             <span class="skill-tag">CSS3</span>
                             <span class="skill-tag">Bootstrap 5</span>
                         </div>
+                        <div class="mb-3">
+                            <div class="small fw-bold mb-1" style="color: var(--muted);">生成式 AI 與創作</div>
+                            <span class="skill-tag">AI 圖像生成</span>
+                            <span class="skill-tag">AI 音樂生成</span>
+                            <span class="skill-tag">文案撰寫</span>
+                        </div>
                         <div>
                             <div class="small fw-bold mb-1" style="color: var(--muted);">工具與部署</div>
                             <span class="skill-tag">VS Code</span>
@@ -745,7 +749,7 @@
                 </article>
             </div>
 
-            <!-- 新增獨立區塊：個人作品集 (Portfolio) -->
+            <!-- 獨立區塊：個人作品集 (Portfolio) -->
             <div class="row mb-5">
                 <article id="portfolio" class="col-md-11">
                     <div class="paper-sheet">
@@ -760,7 +764,8 @@
                                 <div class="note-card">
                                     <span class="status-pill">09/22</span>
                                     <h3 class="h6 fw-bold mb-1">《我的礁島想像》——用 Gemini Nano Banana 打造創意圖像</h3>
-                                    <p class="small mb-2" style="color: var(--muted);">工具：Gemini Nano Banana</p>
+                                    <p class="small mb-1" style="color: var(--muted);">工具：Gemini Nano Banana</p>
+                                    <p class="small mb-2">利用 AI 圖像生成打造的創意礁島作品，完整創作理念請見 PDF。</p>
                                     <a href="portfolio/0922_island.pdf" target="_blank" rel="noopener" class="btn-soft d-inline-block text-decoration-none">查看簡報 PDF</a>
                                 </div>
                             </div>
@@ -770,7 +775,8 @@
                                 <div class="note-card">
                                     <span class="status-pill">09/29</span>
                                     <h3 class="h6 fw-bold mb-1">從 AI 商品到廣告文案</h3>
-                                    <p class="small mb-2" style="color: var(--muted);">工具：AI 繪圖工具 / 文字生成 AI</p>
+                                    <p class="small mb-1" style="color: var(--muted);">工具：AI 繪圖工具 / 文字生成 AI</p>
+                                    <p class="small mb-2">結合生成式圖像與行銷文案的完整企劃，詳細內容請見 PDF。</p>
                                     <a href="portfolio/0929_product.pdf" target="_blank" rel="noopener" class="btn-soft d-inline-block text-decoration-none">查看文案 PDF</a>
                                 </div>
                             </div>
@@ -780,11 +786,12 @@
                                 <div class="note-card">
                                     <span class="status-pill">10/06</span>
                                     <h3 class="h6 fw-bold mb-1">Google Lyria 3.5 生成式音樂</h3>
-                                    <p class="small mb-2" style="color: var(--muted);">工具：Google Lyria 3.5</p>
+                                    <p class="small mb-1" style="color: var(--muted);">工具：Google Lyria 3.5</p>
+                                    <p class="small mb-2">使用文字提示詞生成的原創音樂片段，可於下方直接播放試聽。</p>
                                     <audio controls class="w-100 mb-0" style="height: 36px;">
-    <source src="audio/1006_lyria.mp3" type="audio/mpeg">
-    你的瀏覽器不支援音訊播放。
-</audio>
+                                        <source src="audio/1006_lyria.mp3" type="audio/mpeg">
+                                        你的瀏覽器不支援音訊播放。
+                                    </audio>
                                 </div>
                             </div>
 
@@ -793,7 +800,8 @@
                                 <div class="note-card">
                                     <span class="status-pill">10/13</span>
                                     <h3 class="h6 fw-bold mb-1">Suno AI，獨一無二的音樂創作</h3>
-                                    <p class="small mb-2" style="color: var(--muted);">工具：Suno AI</p>
+                                    <p class="small mb-1" style="color: var(--muted);">工具：Suno AI</p>
+                                    <p class="small mb-2">透過 Suno AI 製作的原創歌曲，歌詞與創作說明請見 PDF。</p>
                                     <a href="portfolio/1013_suno.pdf" target="_blank" rel="noopener" class="btn-soft d-inline-block text-decoration-none">查看歌詞／說明 PDF</a>
                                 </div>
                             </div>
@@ -803,6 +811,8 @@
                                 <div class="note-card">
                                     <span class="status-pill">期中專案</span>
                                     <h3 class="h6 fw-bold mb-1">期中完整作品</h3>
+                                    <p class="small mb-1" style="color: var(--muted);">工具：生成式 AI 工具與多媒體製作軟體</p>
+                                    <p class="small mb-2">整合前半學期所學的期中完整專題成果與製作歷程，請點選下方檢視報告。</p>
                                     <a href="portfolio/midterm.pdf" target="_blank" rel="noopener" class="btn-soft d-inline-block text-decoration-none">查看期中報告 PDF</a>
                                 </div>
                             </div>
@@ -1204,13 +1214,35 @@
                 </div>
             </article>
 
+            <!-- 學習心得與反思 (Reflection) -->
+            <div class="row mb-5">
+                <article id="reflection" class="col-12">
+                    <div class="paper-sheet">
+                        <span class="tape right" aria-hidden="true"></span>
+                        <div class="mag-head">
+                            <h2>學習心得與反思<span class="en">Reflection</span></h2>
+                            <span class="mag-num">NO. 07</span>
+                        </div>
+                        <p class="small mb-2">
+                            學期初聽到期末要自己做一個網站覺得很困難，但跟著老師一週一週地學，從最一開始的基本字形、查 MDN，到最後加上響應式網頁的應用，就慢慢能做出專屬於自己的網頁。
+                        </p>
+                        <p class="small mb-2">
+                            我在整個學期中最滿意的就是期末做出來的網頁，因為它包含了我在學期中以前所做出來的所有成品，那些成品都是我剛開始學習下指令給 AI 來完成的，裡面也有我自己很感興趣的內容。
+                        </p>
+                        <p class="small mb-0">
+                            我在製作網頁的過程中遇到最大的困難在於調整排版，剛開始只會基本的由上而下排，但後來參考了各種雜誌排版，還有與 AI 互動調整排版和構圖，最終有達成我理想中的版面。
+                        </p>
+                    </div>
+                </article>
+            </div>
+
             <!-- 第六排：不對稱留言表單 + 地圖 -->
             <div class="row g-4 align-items-start">
                 <article id="contact" class="col-md-5">
                     <div class="glass-sheet">
                         <div class="mag-head">
                             <h2>留言交流<span class="en">Contact</span></h2>
-                            <span class="mag-num">NO. 07</span>
+                            <span class="mag-num">NO. 08</span>
                         </div>
                         <form onsubmit="alert('謝謝你的留言！（目前為靜態展示表單，尚未串接後端資料庫）'); return false;">
                             <fieldset>
@@ -1237,7 +1269,7 @@
                     <div class="paper-sheet">
                         <div class="mag-head">
                             <h2>學校位置<span class="en">Location</span></h2>
-                            <span class="mag-num">NO. 08</span>
+                            <span class="mag-num">NO. 09</span>
                         </div>
                         <div class="ratio ratio-16x9" style="max-height: 250px; border: 1px solid var(--line);">
                             <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3615.2784024338266!2d121.54206247541927!3d25.02462437782254!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3442a908a8232611%3A0xeebfb2d71a5025c7!2z5ZyL56uL6Ie65YyX5pWZ6IKy5aSn5a24!5e0!3m2!1szh-TW!2stw!4v1731827435609!5m2!1szh-TW!2stw" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
